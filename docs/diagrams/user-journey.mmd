@@ -1,0 +1,17 @@
+flowchart LR
+  Home[GROUP1001 Home] --> About[About Us]
+  Home --> Companies[Companies]
+  Home --> Partnerships[Partnerships]
+  Home --> News[News]
+  Home --> Careers[Careers]
+  Careers --> Open[See Open Positions]
+
+  class Home homeClass; class About aboutClass; class Companies compClass; class Partnerships partClass; class News newsClass; class Careers careersClass; class Open ctaClass;
+
+  classDef homeClass fill:#f7c6a3,stroke:#5b3b2e,color:#111;
+  classDef aboutClass fill:#cfe8ff,stroke:#0366d6,color:#022;
+  classDef compClass fill:#e8f5e9,stroke:#2e7d32,color:#022;
+  classDef partClass fill:#fff3e0,stroke:#fb8c00,color:#222;
+  classDef newsClass fill:#f3e5f5,stroke:#8e24aa,color:#222;
+  classDef careersClass fill:#ffebee,stroke:#c62828,color:#222;
+  classDef ctaClass fill:#ffe082,stroke:#ff6f00,color:#222;
