@@ -16,7 +16,7 @@ test.describe('Group 1001 - Homepage', () => {
     await homePage.isLoaded();
   });
 
-  test('TC-01: Homepage loads with expected hero content and primary navigation @smoke', async ({ page }) => {
+  test('Homepage loads with expected hero content and primary navigation @smoke', async ({ page }) => {
     const homePage = new HomePage(page);
 
     // Verify page-level metadata
@@ -53,7 +53,7 @@ test.describe('Group 1001 - Homepage', () => {
     await expect(homePage.copyrightText).toBeVisible();
   });
 
-  test('TC-02: "About Us" navigation link routes to the About Us page @regression', async ({ page }) => {
+  test('"About Us" navigation link routes to the About Us page @regression', async ({ page }) => {
     const homePage = new HomePage(page);
 
     await homePage.aboutUsLink.click();
