@@ -8,9 +8,14 @@ targeting the public marketing site **https://www.group1001.com/home**.
 ```
 group1001-playwright-tests/
 ├── pages/
-│   └── HomePage.ts        # Page Object Model for the homepage
+│   ├── HomePage.ts        # Page Object Model for the homepage
+│   └── AboutPage.ts       # Page Object Model for the About Us page
 ├── tests/
-│   └── homepage.spec.ts   # 2 test cases (TC-01, TC-02)
+│   ├── api/
+│   │   └── api.spec.ts    # API tests for public routes
+│   └── ui/
+│       ├── homepage.spec.ts
+│       └── about.spec.ts
 ├── playwright.config.ts   # Cross-browser config (Chromium, Firefox, WebKit)
 ├── tsconfig.json
 ├── package.json
@@ -42,7 +47,8 @@ npm run test:debug      # Headed with Playwright inspector (PWDEBUG)
 
 New tests:
 
-- `tests/about.spec.ts` — basic About Us checks (title/URL, heading, nav)
+- `tests/ui/about.spec.ts` — basic About Us checks (title/URL, heading, nav)
+- `tests/api/api.spec.ts` — API checks for the public `/home` and `/aboutus` routes
 - `pages/AboutPage.ts` — Page Object for the About Us page
  
 Capture artifacts for a run (trace/video/screenshots):
